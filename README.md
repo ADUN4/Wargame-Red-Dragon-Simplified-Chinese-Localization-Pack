@@ -1,0 +1,1 @@
+# Wargame-Red-Dragon-Simplified-Chinese-Localization-Pack
